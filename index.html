@@ -1,0 +1,571 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Experience the premium Strivora Chocolate Brownie Protein + Creatine Bar through an immersive, scroll-controlled visual journey.">
+    <title>Strivora | Premium Protein + Creatine Bar</title>
+    
+    <!-- Google Fonts: Outfit -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;0,700;1,400&family=Outfit:wght@200;300;400;500;600;700;800;900&display=swap" rel="stylesheet">
+    
+    <!-- Linked Stylesheet -->
+    <link rel="stylesheet" href="index.css">
+</head>
+<body>
+
+    <!-- Premium Preloader (Option A blank dark screen fade-in) -->
+    <div id="preloader" class="preloader-overlay"></div>
+
+    <!-- Header / Navigation Bar -->
+    <header class="site-header">
+        <div class="header-container">
+            <a href="#" class="header-logo-link">
+                <img src="logo.jpg" alt="Strivora Logo" class="header-logo-img">
+            </a>
+            <nav class="header-nav">
+                <a href="#performance-refined-section" class="nav-link">Performance</a>
+                <a href="#formula-section" class="nav-link">Formula</a>
+                <a href="#faq-section" class="nav-link">FAQ</a>
+            </nav>
+            <a href="#early-access-section" class="header-cta-btn">Join Early Access</a>
+            <!-- Mobile Menu Toggle -->
+            <button class="mobile-nav-toggle" aria-label="Toggle navigation">
+                <span class="hamburger-bar"></span>
+                <span class="hamburger-bar"></span>
+                <span class="hamburger-bar"></span>
+            </button>
+        </div>
+    </header>
+
+    <!-- Background Animation Canvas -->
+    <div class="canvas-container">
+        <canvas id="animation-canvas"></canvas>
+        <div class="vignette-overlay"></div>
+    </div>
+
+    <!-- Scroll Timeline Structure -->
+    <main class="scroll-container">
+        
+        <!-- Story Panel 1: Hero Splash -->
+        <section class="story-panel active" id="panel-1">
+            <div class="panel-content text-left">
+                <span class="panel-badge">Introducing Strivora</span>
+                <h1 class="panel-title">FOR THOSE<br><span class="highlight">WHO STRIVE.</span></h1>
+                <p class="panel-description">For those who strive. Strivora combines premium protein, clinically dosed creatine, and exceptional taste into a convenient daily performance bar. Built for ambitious individuals who demand more from their nutrition.</p>
+                
+                <!-- Performance nutrition stats deck -->
+                <div class="hero-stats">
+                    <div class="hero-stat-item">
+                        <span class="stat-num">20G</span>
+                        <span class="stat-label">Protein</span>
+                    </div>
+                    <div class="hero-stat-divider"></div>
+                    <div class="hero-stat-item">
+                        <span class="stat-num">4G</span>
+                        <span class="stat-label">Creatine</span>
+                    </div>
+                    <div class="hero-stat-divider"></div>
+                    <div class="hero-stat-item">
+                        <span class="stat-num">0G</span>
+                        <span class="stat-label">Added Sugar</span>
+                    </div>
+                </div>
+
+                <div class="scroll-indicator">
+                    <span class="mouse-icon"><span class="wheel"></span></span>
+                    <span>Scroll to reveal</span>
+                </div>
+            </div>
+            <div class="panel-media">
+                <div class="logo-integrated-container">
+                    <img src="logo.jpg" alt="Strivora Logo" class="hero-logo">
+                </div>
+            </div>
+        </section>
+
+        <!-- Pure Visual Reveal Spaces (No overlapping cards to cover the animation) -->
+        <div class="reveal-gap-panel"></div>
+        <div class="reveal-gap-panel"></div>
+        <div class="reveal-gap-panel"></div>
+
+        <!-- Final Product & Specs Section -->
+        <section class="specs-section" id="specs-container">
+            <div class="specs-wrapper">
+                <div class="specs-header">
+                    <span class="panel-badge">Product Breakdown</span>
+                    <h2 class="specs-main-title">STRIVORA PERFORMANCE VALUE</h2>
+                    <p class="specs-subtitle">Engineered with high-potency ingredients for individuals who demand elite results.</p>
+                </div>
+
+                <!-- Three-column premium benefits highlights deck -->
+                <div class="benefits-highlights-grid">
+                    <div class="benefit-highlight-card">
+                        <div class="benefit-card-glow"></div>
+                        <span class="benefit-card-val">20G</span>
+                        <h3 class="benefit-card-title">Pure Protein Blend</h3>
+                        <p class="benefit-card-desc">Milk and whey protein isolate cores to accelerate muscle synthesis and recovery after demanding sessions.</p>
+                    </div>
+                    <div class="benefit-highlight-card">
+                        <div class="benefit-card-glow"></div>
+                        <span class="benefit-card-val">4G</span>
+                        <h3 class="benefit-card-title">Creatine Monohydrate</h3>
+                        <p class="benefit-card-desc">Clinically dosed to saturate cellular ATP pathways, maximizing strength output and athletic training volume.</p>
+                    </div>
+                    <div class="benefit-highlight-card">
+                        <div class="benefit-card-glow"></div>
+                        <span class="benefit-card-val">0G</span>
+                        <h3 class="benefit-card-title">Added Sugars</h3>
+                        <p class="benefit-card-desc">Uncompromising rich chocolate brownie indulgence with no glycemic spikes or post-exercise crashes.</p>
+                    </div>
+                </div>
+
+
+            </div>
+        </section>
+
+        <!-- SECTION 1: THE FORMULA -->
+        <section class="formula-section" id="formula-section">
+            <div class="section-container">
+                <div class="section-header">
+                    <h2 class="section-title">Every Ingredient<br><span class="highlight">Earns Its Place.</span></h2>
+                    <p class="section-subtitle">Built with purpose. Nothing unnecessary. Nothing overlooked.</p>
+                </div>
+                
+                <div class="formula-display">
+                    <!-- Center Core Formula -->
+                    <div class="formula-center">
+                        <div class="core-glow"></div>
+                        <div class="core-box">
+                            <span class="core-tag">STRIVORA</span>
+                            <span class="core-label">CORE FORMULA</span>
+                        </div>
+                    </div>
+                    
+                    <!-- Thin Connecting Lines -->
+                    <svg class="formula-lines" id="formula-lines-svg" viewBox="0 0 800 500">
+                        <line x1="200" y1="110" x2="400" y2="250" class="conn-line" id="line-whey" />
+                        <line x1="600" y1="110" x2="400" y2="250" class="conn-line" id="line-creatine" />
+                        <line x1="200" y1="390" x2="400" y2="250" class="conn-line" id="line-cocoa" />
+                        <line x1="600" y1="390" x2="400" y2="250" class="conn-line" id="line-fiber" />
+                    </svg>
+                    
+                    <!-- Ingredient Nodes -->
+                    <!-- Node 1: Whey Protein (Top Left) -->
+                    <div class="ingredient-node top-left" data-target="line-whey">
+                        <div class="node-icon">
+                            <svg class="node-svg" viewBox="0 0 24 24" fill="none" stroke="currentColor">
+                                <path d="M12 2C12 2 6 9 6 13C6 16.3137 8.68629 19 12 19C15.3137 19 18 16.3137 18 13C18 9 12 2 12 2Z" stroke-linecap="round" stroke-linejoin="round"/>
+                                <path d="M12 17C10.3431 17 9 15.6569 9 14" stroke-linecap="round"/>
+                            </svg>
+                        </div>
+                        <div class="node-content">
+                            <h3 class="node-title">Whey Protein</h3>
+                            <p class="node-desc">Rapidly absorbed premium isolate for immediate muscle repair and synthesis.</p>
+                        </div>
+                    </div>
+                    
+                    <!-- Node 2: Creatine Monohydrate (Top Right) -->
+                    <div class="ingredient-node top-right" data-target="line-creatine">
+                        <div class="node-icon">
+                            <svg class="node-svg" viewBox="0 0 24 24" fill="none" stroke="currentColor">
+                                <path d="M13 2L3 14H12L11 22L21 10H12L13 2Z" stroke-linecap="round" stroke-linejoin="round"/>
+                            </svg>
+                        </div>
+                        <div class="node-content">
+                            <h3 class="node-title">Creatine Monohydrate</h3>
+                            <p class="node-desc">Clinically dosed at 4g to saturate ATP pathways, maximizing strength output.</p>
+                        </div>
+                    </div>
+                    
+                    <!-- Node 3: Cocoa (Bottom Left) -->
+                    <div class="ingredient-node bottom-left" data-target="line-cocoa">
+                        <div class="node-icon">
+                            <svg class="node-svg" viewBox="0 0 24 24" fill="none" stroke="currentColor">
+                                <path d="M12 3C7 3 3 7 3 12C3 17 7 21 12 21C17 21 21 17 21 12C21 7 17 3 12 3Z" stroke-linecap="round" stroke-linejoin="round"/>
+                                <path d="M3 12H21" stroke-linecap="round" stroke-linejoin="round"/>
+                                <path d="M12 3C15 6 15 18 12 21" stroke-linecap="round" stroke-linejoin="round"/>
+                                <path d="M12 3C9 6 9 18 12 21" stroke-linecap="round" stroke-linejoin="round"/>
+                            </svg>
+                        </div>
+                        <div class="node-content">
+                            <h3 class="node-title">Pure Cocoa</h3>
+                            <p class="node-desc">Rich, antioxidant-dense cocoa for authentic, indulgent Chocolate Brownie flavor.</p>
+                        </div>
+                    </div>
+                    
+                    <!-- Node 4: Dietary Fiber (Bottom Right) -->
+                    <div class="ingredient-node bottom-right" data-target="line-fiber">
+                        <div class="node-icon">
+                            <svg class="node-svg" viewBox="0 0 24 24" fill="none" stroke="currentColor">
+                                <path d="M2 22C2 22 6 14 12 14C18 14 22 22 22 22" stroke-linecap="round"/>
+                                <path d="M12 2C12 2 12 8 12 14" stroke-linecap="round"/>
+                                <path d="M12 6C14 6 18 4 18 4C18 4 17 8 14 9C12 9.5 12 11 12 11" stroke-linecap="round" stroke-linejoin="round"/>
+                                <path d="M12 8C10 8 6 6 6 6C6 6 7 10 10 11C12 11.5 12 13 12 13" stroke-linecap="round" stroke-linejoin="round"/>
+                            </svg>
+                        </div>
+                        <div class="node-content">
+                            <h3 class="node-title">Dietary Fiber</h3>
+                            <p class="node-desc">Promotes digestive health and yields a balanced glycemic index response.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- SECTION 2: PERFORMANCE, REFINED -->
+        <section class="performance-refined-section" id="performance-refined-section">
+            <div class="section-container">
+                <div class="section-header">
+                    <h2 class="section-title">Performance<br><span class="highlight">Without Compromise.</span></h2>
+                </div>
+                
+                <div class="premium-cards-grid">
+                    <!-- Card 1: Strength -->
+                    <div class="premium-card">
+                        <div class="card-glow"></div>
+                        <div class="card-icon">
+                            <svg class="card-icon-svg" viewBox="0 0 24 24" fill="none" stroke="currentColor">
+                                <path d="M13 2L3 14H12L11 22L21 10H12L13 2Z" stroke-linecap="round" stroke-linejoin="round"/>
+                            </svg>
+                        </div>
+                        <h3 class="card-card-title">Strength</h3>
+                        <p class="card-desc">Clinically dosed creatine to saturate ATP pathways, maximizing skeletal power and training capacity.</p>
+                    </div>
+                    
+                    <!-- Card 2: Recovery -->
+                    <div class="premium-card">
+                        <div class="card-glow"></div>
+                        <div class="card-icon">
+                            <svg class="card-icon-svg" viewBox="0 0 24 24" fill="none" stroke="currentColor">
+                                <path d="M12 2C12 2 6 9 6 13C6 16.3137 8.68629 19 12 19C15.3137 19 18 16.3137 18 13C18 9 12 2 12 2Z" stroke-linecap="round" stroke-linejoin="round"/>
+                                <path d="M12 17C10.3431 17 9 15.6569 9 14" stroke-linecap="round"/>
+                            </svg>
+                        </div>
+                        <h3 class="card-card-title">Recovery</h3>
+                        <p class="card-desc">20g of pure whey and milk protein isolates to provide continuous amino acids for rapid tissue repair.</p>
+                    </div>
+                    
+                    <!-- Card 3: Clean Nutrition -->
+                    <div class="premium-card">
+                        <div class="card-glow"></div>
+                        <div class="card-icon">
+                            <svg class="card-icon-svg" viewBox="0 0 24 24" fill="none" stroke="currentColor">
+                                <path d="M2 22C2 22 6 14 12 14C18 14 22 22 22 22" stroke-linecap="round"/>
+                                <path d="M12 2C12 2 12 8 12 14" stroke-linecap="round"/>
+                                <path d="M12 6C14 6 18 4 18 4C18 4 17 8 14 9C12 9.5 12 11 12 11" stroke-linecap="round" stroke-linejoin="round"/>
+                                <path d="M12 8C10 8 6 6 6 6C6 6 7 10 10 11C12 11.5 12 13 12 13" stroke-linecap="round" stroke-linejoin="round"/>
+                            </svg>
+                        </div>
+                        <h3 class="card-card-title">Clean Nutrition</h3>
+                        <p class="card-desc">0g added sugar. Sourced with absolute ingredient integrity to eliminate insulin spikes or post-exercise crashes.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- SECTION 3: PRODUCT SHOWCASE -->
+        <section class="product-showcase-section" id="product-showcase-section">
+            <div class="showcase-glow-radial"></div>
+            <!-- Custom CSS particles generated in container -->
+            <div class="showcase-particles" id="showcase-particles"></div>
+            
+            <div class="section-container">
+                <div class="showcase-header">
+                    <span class="showcase-badge">Technical Masterpiece</span>
+                    <h2 class="showcase-title">Engineered <em>Elegance.</em></h2>
+                    <p class="showcase-subtitle">A symmetrical alignment of raw performance metrics and pure product refinement.</p>
+                </div>
+                
+                <div class="showcase-display">
+                    <!-- Highlight annotations pointing to product -->
+                    <div class="showcase-annotation left-top">
+                        <div class="annotation-text">
+                            <span class="annotation-val">20g</span>
+                            <span class="annotation-label">Pure Protein Blend</span>
+                        </div>
+                        <div class="annotation-line-horiz"></div>
+                    </div>
+                    
+                    <div class="showcase-annotation left-bottom">
+                        <div class="annotation-text">
+                            <span class="annotation-val">4g</span>
+                            <span class="annotation-label">Creatine Monohydrate</span>
+                        </div>
+                        <div class="annotation-line-horiz"></div>
+                    </div>
+                    
+                    <!-- Centered product render -->
+                    <div class="showcase-render-container">
+                        <div class="spotlight-shadow"></div>
+                        <img src="showcase_hero.png" alt="Strivora Chocolate Brownie Bar" class="showcase-render">
+                    </div>
+                    
+                    <div class="showcase-annotation right-top">
+                        <div class="annotation-line-horiz"></div>
+                        <div class="annotation-text">
+                            <span class="annotation-val">60g</span>
+                            <span class="annotation-label">Performance Bar</span>
+                        </div>
+                    </div>
+                    
+                    <div class="showcase-annotation right-bottom">
+                        <div class="annotation-line-horiz"></div>
+                        <div class="annotation-text">
+                            <span class="annotation-val">Flavor</span>
+                            <span class="annotation-label">Chocolate Brownie</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- SECTION 4: WHY STRIVORA -->
+        <section class="why-strivora-section" id="why-strivora-section">
+            <div class="section-container editorial-layout">
+                <div class="editorial-left">
+                    <h2 class="section-title">For Those<br><span class="highlight">Who Strive.</span></h2>
+                </div>
+                <div class="editorial-right">
+                    <p class="editorial-paragraph">
+                        Strivora was created for ambitious individuals who demand more from their nutrition. Every bar combines premium protein, clinically dosed creatine, and exceptional taste in one convenient performance-focused format.
+                    </p>
+                </div>
+            </div>
+        </section>
+
+        <!-- SECTION 5: COMING SOON -->
+        <section class="coming-soon-section" id="coming-soon-section">
+            <div class="section-container">
+                <div class="section-header">
+                    <h2 class="section-title">Something Worth<br><span class="highlight">Waiting For.</span></h2>
+                    <p class="section-subtitle">The first batch of Strivora is coming soon.</p>
+                </div>
+                
+                <div class="stats-deck-grid">
+                    <div class="stat-deck-card">
+                        <span class="stat-deck-num">01</span>
+                        <h3 class="stat-deck-title">Limited First Batch</h3>
+                        <p class="stat-deck-desc">First run restricted to exactly 500 batches to maintain quality and flavor profile.</p>
+                    </div>
+                    <div class="stat-deck-card">
+                        <span class="stat-deck-num">02</span>
+                        <h3 class="stat-deck-title">Founder Access</h3>
+                        <p class="stat-deck-desc">Direct communications line to Strivora creators to suggest future flavors and iterations.</p>
+                    </div>
+                    <div class="stat-deck-card">
+                        <span class="stat-deck-num">03</span>
+                        <h3 class="stat-deck-title">Exclusive Launch Pricing</h3>
+                        <p class="stat-deck-desc">Locked-in early adopter rates on all subsequent automatic shipments.</p>
+                    </div>
+                    <div class="stat-deck-card">
+                        <span class="stat-deck-num">04</span>
+                        <h3 class="stat-deck-title">Early Access</h3>
+                        <p class="stat-deck-desc">Be among the first to receive launch announcements, product updates, exclusive launch pricing information, and founder communications.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- SECTION 6: EARLY ACCESS (Important Validation Form) -->
+        <section class="early-access-section" id="early-access-section">
+            <div class="section-container">
+                <div class="reservation-card-wrapper">
+                    <div class="reservation-card-glow"></div>
+                    <div class="reservation-card-content">
+                        <h2 class="section-title">JOIN THE FIRST WAVE.</h2>
+                        <p class="section-subtitle">Get launch updates, product announcements, and early access opportunities before the public launch.</p>
+                        
+                        <!-- Form Structure -->
+                        <form id="early-access-form" class="reservation-form" novalidate>
+                            <div class="waitlist-form-group">
+                                <div class="form-field-group">
+                                    <input type="email" id="email-address" class="form-input" placeholder=" " required>
+                                    <label for="email-address" class="form-input-label">Email Address</label>
+                                    <span class="form-validation-error" id="email-address-error">A valid email address is required</span>
+                                </div>
+                                <button type="submit" class="btn-submit-form" id="btn-submit-form">
+                                    <span class="btn-submit-text">Reserve Your Spot</span>
+                                    <div class="btn-submit-loader"></div>
+                                </button>
+                            </div>
+                        </form>
+                        
+                        <!-- Submission Success Box -->
+                        <div id="reservation-success-box" class="reservation-success-box">
+                            <div class="success-check-badge">✓</div>
+                            <h3 class="success-heading">Waitlist Spot Reserved</h3>
+                            <p class="success-detail">Thank you. Your early access slot has been secured in our system.</p>
+                            <div class="member-serial-badge">
+                                <span class="serial-meta">MEMBER CODE</span>
+                                <span class="serial-id" id="assigned-serial-number">MEMBER #284 / 500</span>
+                            </div>
+                        </div>
+
+                        <!-- Perks check grid -->
+                        <div class="perks-checklist-grid">
+                            <div class="perk-checkbox-item">
+                                <span class="perk-checkbox-icon">✓</span>
+                                <span class="perk-checkbox-text">Early Access</span>
+                            </div>
+                            <div class="perk-checkbox-item">
+                                <span class="perk-checkbox-icon">✓</span>
+                                <span class="perk-checkbox-text">Exclusive Discounts</span>
+                            </div>
+                            <div class="perk-checkbox-item">
+                                <span class="perk-checkbox-icon">✓</span>
+                                <span class="perk-checkbox-text">Launch Updates</span>
+                            </div>
+                            <div class="perk-checkbox-item">
+                                <span class="perk-checkbox-icon">✓</span>
+                                <span class="perk-checkbox-text">Founder Community Access</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- SECTION 7: FAQ (Accordion Panel) -->
+        <section class="faq-section" id="faq-section">
+            <div class="section-container">
+                <div class="section-header">
+                    <h2 class="section-title">Frequently Asked Questions</h2>
+                </div>
+                
+                <div class="faq-accordion-container">
+                    <!-- Q1 -->
+                    <div class="faq-accordion-item">
+                        <button class="faq-accordion-header">
+                            <span class="faq-accordion-title">What makes Strivora different from a regular protein bar?</span>
+                            <span class="faq-accordion-chevron"></span>
+                        </button>
+                        <div class="faq-accordion-body">
+                            <div class="faq-accordion-content">
+                                Strivora combines 20g of protein and 4g of creatine monohydrate in a single bar. Instead of carrying separate supplements, you get performance-focused nutrition in a convenient, great-tasting format designed for active lifestyles.
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <!-- Q2 -->
+                    <div class="faq-accordion-item">
+                        <button class="faq-accordion-header">
+                            <span class="faq-accordion-title">Is the creatine dose clinically effective?</span>
+                            <span class="faq-accordion-chevron"></span>
+                        </button>
+                        <div class="faq-accordion-body">
+                            <div class="faq-accordion-content">
+                                Yes. Each Strivora bar contains 4g of creatine monohydrate, one of the most researched ingredients in sports nutrition. It's included to support strength, power, and training performance.
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <!-- Q3 -->
+                    <div class="faq-accordion-item">
+                        <button class="faq-accordion-header">
+                            <span class="faq-accordion-title">Does Strivora contain added sugar?</span>
+                            <span class="faq-accordion-chevron"></span>
+                        </button>
+                        <div class="faq-accordion-body">
+                            <div class="faq-accordion-content">
+                                No. Strivora is formulated with no added sugar, helping you enjoy a rich chocolate brownie experience without unnecessary sugar loading.
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <!-- Q4 -->
+                    <div class="faq-accordion-item">
+                        <button class="faq-accordion-header">
+                            <span class="faq-accordion-title">Who is Strivora made for?</span>
+                            <span class="faq-accordion-chevron"></span>
+                        </button>
+                        <div class="faq-accordion-body">
+                            <div class="faq-accordion-content">
+                                Strivora is built for anyone pursuing progress—whether you're lifting weights, training for a sport, balancing a busy schedule, or simply looking for smarter nutrition. If you're working toward a goal, Strivora is designed to support the journey.
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <!-- Q5 -->
+                    <div class="faq-accordion-item">
+                        <button class="faq-accordion-header">
+                            <span class="faq-accordion-title">When will Strivora be available?</span>
+                            <span class="faq-accordion-chevron"></span>
+                        </button>
+                        <div class="faq-accordion-body">
+                            <div class="faq-accordion-content">
+                                Strivora is currently in development. Join the early access list to receive launch updates, product news, exclusive announcements, and priority access when we go live.
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- PREMIUM FOOTER -->
+        <footer class="site-footer">
+            <div class="footer-brand-section text-center">
+                <div class="footer-logo-wrapper-large">
+                    <img src="logo.jpg" alt="Strivora Logo" class="footer-logo-img-large">
+                </div>
+                <p class="footer-tagline-large">FOR THOSE WHO <span class="highlight">STRIVE.</span></p>
+                <p class="footer-brand-statement-large">Performance nutrition designed for ambitious individuals pursuing progress every day.</p>
+            </div>
+            
+            <div class="footer-container">
+                <!-- Quick Links Column -->
+                <div class="footer-links-col">
+                    <h4 class="footer-col-title">Navigation</h4>
+                    <ul class="footer-links-list">
+                        <li><a href="#performance-refined-section" class="footer-link">Performance</a></li>
+                        <li><a href="#formula-section" class="footer-link">Formula</a></li>
+                        <li><a href="#faq-section" class="footer-link">FAQ</a></li>
+                        <li><a href="#early-access-section" class="footer-link">Early Access</a></li>
+                    </ul>
+                </div>
+                
+                <!-- Newsletter Signup Column -->
+                <div class="footer-newsletter-col">
+                    <h4 class="footer-col-title">Early Access</h4>
+                    <p class="footer-newsletter-text">Join the founding waitlist and receive launch updates, product announcements, and priority access.</p>
+                    <form id="footer-newsletter-form" class="footer-newsletter-form" novalidate>
+                        <div class="footer-form-group">
+                            <input type="email" id="footer-newsletter-email" class="footer-form-input" placeholder="Enter your email address" required>
+                            <button type="submit" class="btn-footer-submit" id="btn-footer-submit">
+                                <span class="btn-footer-submit-text">Subscribe</span>
+                                <div class="btn-footer-submit-loader"></div>
+                            </button>
+                        </div>
+                        <span class="footer-validation-error" id="footer-email-error">A valid email address is required</span>
+                    </form>
+                    
+                    <!-- Newsletter Success Message Box -->
+                    <div id="footer-newsletter-success" class="footer-newsletter-success-box">
+                        <span class="success-icon">✓</span>
+                        <span class="success-text">Waitlist registration secured!</span>
+                    </div>
+                </div>
+            </div>
+            
+            <!-- Legal Bar -->
+            <div class="footer-legal-bar">
+                <div class="legal-container">
+                    <span class="copyright-text">&copy; 2026 Strivora. All rights reserved.</span>
+                    <div class="legal-links">
+                        <a href="#" class="legal-link">Privacy Policy</a>
+                        <span class="legal-separator">|</span>
+                        <a href="#" class="legal-link">Terms of Use</a>
+                    </div>
+                </div>
+            </div>
+        </footer>
+    </main>
+
+
+
+    <!-- Script Entrypoint -->
+    <script src="index.js"></script>
+</body>
+</html>
